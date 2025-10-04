@@ -24,4 +24,9 @@ export function getSupabaseClient(): SupabaseClient {
   return cachedClient;
 }
 
+// For testing purposes
+export function __clearCache() {
+  cachedClient = null;
+}
+
 
